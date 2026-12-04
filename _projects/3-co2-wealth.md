@@ -14,14 +14,6 @@ custom_js:
 
 **By Hridhay Prabahar** (group of 1: Hridhay Prabahar)
 
-<div class="left">
-{% include elements/button.html link="https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv" text="The Data" %}
-</div>
-
-<div class="right">
-{% include elements/button.html link="https://github.com/HridhayP/HridhayP.github.io/blob/main/python_notebooks/fp3_co2.ipynb" text="The Analysis" %}
-</div>
-
 Carbon dioxide (CO2) is the main gas behind climate change, and it mostly comes from burning coal, oil, and gas for electricity, cars, and factories. Every country emits some, but the amounts are very different. A person in the United States is responsible for about 15 tonnes of CO2 a year, while a person in India is responsible for about 2. This page looks at one big reason for that gap: how rich a country is.
 
 ## How the world got here
@@ -48,3 +40,11 @@ CO2 stays in the air for centuries, so what matters for warming is the total amo
 
 - **Main dataset:** Hannah Ritchie, Pablo Rosado, and Max Roser (2023). "CO2 and Greenhouse Gas Emissions." Published online at OurWorldinData.org. Data: [github.com/owid/co2-data](https://github.com/owid/co2-data) (CC BY 4.0). The CO2 numbers come from the Global Carbon Project's [Global Carbon Budget](https://globalcarbonbudget.org), GDP from the Maddison Project Database, and population from UN World Population Prospects.
 - **Contextual visualizations:** Both contextual charts ("World CO2 emissions by source" and "Top 15 countries by total CO2 emitted") were made by me from the same Our World in Data dataset. The code for them, and for the main chart, is in [my analysis notebook](https://github.com/HridhayP/HridhayP.github.io/blob/main/python_notebooks/fp3_co2.ipynb).
+
+<div class="left">
+{% include elements/button.html link="https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv" text="The Data" %}
+</div>
+
+<div class="right">
+{% include elements/button.html link="https://github.com/HridhayP/HridhayP.github.io/blob/main/python_notebooks/fp3_co2.ipynb" text="The Analysis" %}
+</div>
